@@ -37,7 +37,7 @@ void compare_guess(wchar_t *guess_word, wchar_t *secret_word, LetterStatus curst
     }
 }
 void update_keyboard(const wchar_t *guess_word, const LetterStatus curstatuses[WORD_LEN], LetterStatus keyboard_status[ALPHABET_SIZE]) {
-    const wchar_t *alphabet = L"абвгдеёжзийклмнопрстуфхцчшщъыьэюя";
+    const wchar_t *alphabet = L"абвгдежзийклмнопрстуфхцчшщъыьэюяё";
     for (int i = 0; i < WORD_LEN; i++) {
         for (int j = 0; j < ALPHABET_SIZE; j++) {
             if (guess_word[i] == alphabet[j]) {
