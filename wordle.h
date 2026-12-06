@@ -6,6 +6,7 @@
 #define ALPHABET_SIZE 33
 
 typedef enum {
+    LETTER_UNKNOWN = -1,
     LETTER_ABSENT = 0,
     LETTER_PRESENT = 1,
     LETTER_CORRECT = 2
@@ -17,20 +18,5 @@ typedef struct {
     int current_streak;
     int max_streak;
 } PlayerStats;
-
-#endif
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #endif
