@@ -50,7 +50,7 @@ int main(void) {
             draw_keyboard(keyboard_status);
 
             wchar_t input[128];
-            wprintf(L"\nПопытка %d из %d. Введите слово из 5 букв: ", attempt + 1, MAX_ATTEMPTS);
+            wprintf(L"\033[1;37m\nПопытка %d из %d. Введите слово из 5 букв: \033[0m", attempt + 1, MAX_ATTEMPTS);
             wscanf(L"%127ls", input);
 
             if (!check_word("words.txt", input)) {
@@ -80,16 +80,16 @@ int main(void) {
         draw_keyboard(keyboard_status);
 
         if (is_win) {
-            wprintf(L"\nПобеда! Загаданное слово: %ls\n\n", secret_word);
+            wprintf(L"\033[1;37m\nПобеда! Загаданное слово: %ls\n\n\033[0m", secret_word);
         } else {
-            wprintf(L"\nВы проиграли! Было загадано: %ls\n\n", secret_word);
+            wprintf(L"\033[1;37m\nВы проиграли! Было загадано: %ls\n\n\033[0m", secret_word);
         }
 
         update_stats(pstats, is_win);
         save_stats(pstats);
         print_stats(pstats);
 
-        wprintf(L"\nСыграть ещё раз? (д/н): ");
+        wprintf(L"\n\033[1;37mСыграть ещё раз? (д/н): \033[0m");
         wscanf(L" %lc", &play_again);
     }
 
