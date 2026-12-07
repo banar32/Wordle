@@ -28,7 +28,7 @@ int random_word(const char *Originfile, wchar_t *ans_word){
     rewind(f);
     int cnt = 0;
     while (fgetws(line,128,f)){
-        line[wcscpn(line, L"\r\n ")] = L'\0';
+        line[wcscspn(line, L"\r\n ")] = L'\0';
         for (int i = 0;i < (int)wcslen(line);i++){
             line[i] = towlower(line[i]);
         }
