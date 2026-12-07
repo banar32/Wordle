@@ -54,7 +54,9 @@ int main(void) {
             wscanf(L"%127ls", input);
 
             if (!check_word("words.txt", input)) {
-                wprintf(L"Такого слова нет в словаре! Введите другое слово.\n");
+                wprintf(L"\033[1;31mТакого слова нет в словаре или неверная длина! Нажмите Enter...\033[0m");
+                while (getwchar() != L'\n');
+                getwchar();
                 continue;
             }
 
