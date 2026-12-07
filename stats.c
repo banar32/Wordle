@@ -19,10 +19,10 @@ void print_stats(const PlayerStats* stats) {
     if (!stats){ 
         return;
     }   
-    wprintf(L"Games Played: %d\n", stats->games_played);
-    wprintf(L"Wins: %d\n", stats->wins);
-    wprintf(L"Current Streak: %d\n", stats->current_streak);
-    wprintf(L"Max Streak: %d\n", stats->max_streak);
+    wprintf(L"\033[1;37mGames Played: %d\033[0m\n", stats->games_played);
+    wprintf(L"\033[1;37mWins: %d\n", stats->wins);
+    wprintf(L"\033[1;37mCurrent Streak: %d\033[0m\n", stats->current_streak);
+    wprintf(L"\033[1;37mMax Streak: %d\033[0m\n", stats->max_streak);
 }
 
 int load_stats(PlayerStats* stats){
