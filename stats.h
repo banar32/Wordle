@@ -7,4 +7,5 @@
 void update_stats(PlayerStats* stats, bool is_win);
 void print_stats(const PlayerStats* stats);
 int save_stats(const PlayerStats* stats);
+int load_stats(PlayerStats* stats);
 #endif
